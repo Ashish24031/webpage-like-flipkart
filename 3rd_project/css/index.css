@@ -1,0 +1,133 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: rgb(234, 228, 228);
+}
+
+header {
+    height: 58px;
+    background-color: rgb(3, 161, 253);
+    color: white;
+    font-style: 'lato', sans-serif;
+    flex-wrap: wrap;
+}
+
+nav {
+    display: flex;
+}
+
+.logo {
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.logo img {
+    width: 95px;
+    padding: 0px 25px;
+}
+
+.search {
+    display: flex;
+    align-items: center;
+}
+
+.btn:hover {
+    color: rgb(246, 246, 246);
+    font-weight: bold;
+}
+
+.search input {
+    width: 30vw;
+    height: 27px;
+    margin: 0px 10px 0px 100px;
+    border-radius: 5px;
+    padding: 5px;
+}
+
+nav ul {
+    height: 60px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+nav ul li {
+    list-style: none;
+    padding: 0px 20px;
+
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: rgb(8, 8, 8);
+    font-weight: bold;
+}
+
+.container {
+
+    min-height: calc(100vh - 58px - 12vh);
+}
+
+footer {
+    height: 12vh;
+    background-color: rgb(28, 32, 35);
+    color: white;
+    font-style: 'lato', sans-serif;
+}
+
+.slider img {
+    width: 80vw;
+    height: 600px;
+}
+
+.slider {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+    margin: 15px 0px;
+}
+
+.card-item img {
+    width: 200px;
+    height: 200px;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    overflow: scroll;
+    max-width: 90vw;
+    margin: 5px auto;
+    border:0px solid grey;
+    background-color: #fff;
+}
+
+.card h2 {
+    margin: 6px 15px;
+}
+
+.lines {
+    text-align: center;
+    width: 180px;
+}
+
+.card-item {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+      padding: 0px 10px 0px 10px;
+}
+
+.card1 {
+    display: flex;
+      margin-left: 10px;
+    /* justify-content: center; */
+}
